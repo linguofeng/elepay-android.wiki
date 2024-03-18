@@ -32,7 +32,7 @@ maven {
             android:exported="true"
             android:launchMode="singleTask">
             <intent-filter>
-                <data android:scheme="__APPSCHEMA__" />
+                <data android:scheme="__URL_SCHEMA__" />
 
                 <action android:name="android.intent.action.VIEW" />
 
