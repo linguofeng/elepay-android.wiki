@@ -25,6 +25,23 @@ maven {
 
 # 使用
 
+在 `AndroidManifest.xml` 中增加
+```xml
+        <activity
+            android:name="io.elepay.android.ElepayCallbackActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <data android:scheme="__APPSCHEMA__" />
+
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+            </intent-filter>
+        </activity>
+```
+
 ```kotlin
 class ElepayExampleApp : Application() {
     override fun onCreate() {
